@@ -28,7 +28,7 @@ Internally manages a local string state so users can type incomplete numbers (e.
 | `label` | Optional | `string \| false` | Inferred | Custom / hide label |
 | `min` | Optional | `number` | - | The minimum value allowed for the input |
 | `max` | Optional | `number` | - | The maximum value allowed for the
-| `parse` | Optional | `(value:string)=>number` | - | Callback taking the value from the input, and returning the value to be stored in the form state. |
+| `parse` | Optional | `(value:string)=>number \| null` | - | Callback taking the value from the input, and returning the value to be stored in the form state. |
 | `placeholder` | Optional | `string` | - | Placeholder text |
 | `step` | Optional | `number \| 'any'` | - | The step attribute to use. Use 'any' to allow any float value. |
 | `validate` | Optional | `Validator \| Validator[]` | - | Validation |
